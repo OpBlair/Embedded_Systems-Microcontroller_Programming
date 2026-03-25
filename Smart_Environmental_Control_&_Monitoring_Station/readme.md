@@ -22,7 +22,8 @@ This project was written using **Register-Level Programming** to demonstrate a d
 
 ## 🔗 Links
 - **Tinkercad Simulation:** [getting here in a jiffy 🥹😂]
-
+## Tinkercad Wiring
+![Tinkercad Wiring Diagram](assets/tinkercadWiring.png)
 ---
 
 ## 📈 Results & Observations
